@@ -1,0 +1,21 @@
+
+{
+  "disk_path": ".",
+  "min_free_percent": 15,
+  "fail_free_percent": 5,
+  "folders_to_watch": ["."],
+  "max_folder_mb": 500,
+  "fail_folder_mb": 750,
+  "max_file_mb": 100,
+  "fail_file_mb": 200,
+  "sites": [
+    "https://example.com",
+    "https://www.python.org",
+    "https://www.wikipedia.org",
+    "https://www.github.com",
+    "https://www.skill-me-intern.in",
+    "https://this-domain-should-not-exist-pysentinel.invalid"
+  ],
+  "website_timeout_seconds": 5,
+  "slow_response_ms": 2000
+}
